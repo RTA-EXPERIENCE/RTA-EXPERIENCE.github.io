@@ -1,0 +1,166 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1f2328;
+  --muted: #59636e;
+  --line: #d1d9e0;
+  --soft: #f6f8fa;
+  --accent: #d6336c;
+  --accent-soft: #fdeef3;
+  --note: #fff8e5;
+  --note-line: #e3b341;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a;
+    --fg: #e6e8eb;
+    --muted: #9aa3ad;
+    --line: #30363d;
+    --soft: #1d2126;
+    --accent: #ff6b9a;
+    --accent-soft: #2a1a21;
+    --note: #2a2414;
+    --note-line: #9e7a1f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+a { color: var(--accent); }
+
+/* ヘッダーとナビ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 16px 0;
+}
+.site-title {
+  display: block;
+  font-weight: 700;
+  color: var(--fg);
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+.site-nav {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 8px;
+}
+.site-nav a {
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--fg);
+  text-decoration: none;
+  font-size: 14px;
+}
+.site-nav a[aria-current="page"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* 本文 */
+.content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+h1 { font-size: 1.7rem; line-height: 1.4; margin: 16px 0; }
+h2 {
+  font-size: 1.35rem;
+  margin-top: 2.2em;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--accent);
+}
+h3 { font-size: 1.12rem; margin-top: 1.8em; }
+li { margin: 2px 0; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin: 8px 0;
+}
+.img-link { display: inline-block; }
+td img { max-width: 180px; margin: 0; }
+
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; min-width: 100%; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 6px 10px; vertical-align: top; }
+th { background: var(--soft); text-align: left; white-space: nowrap; }
+
+blockquote {
+  margin: 16px 0;
+  padding: 10px 14px;
+  background: var(--note);
+  border-left: 4px solid var(--note-line);
+  border-radius: 4px;
+}
+blockquote p { margin: 0; }
+
+pre {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.92em; }
+:not(pre) > code { background: var(--soft); padding: 1px 5px; border-radius: 4px; }
+
+details {
+  margin: 20px 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0 14px;
+  background: var(--soft);
+}
+details summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
+details[open] { padding-bottom: 12px; }
+
+hr { border: none; border-top: 1px dashed var(--line); margin: 20px 0; }
+
+/* トップページの役職カード */
+.role-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+.role-card {
+  display: block;
+  height: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--fg);
+}
+.role-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+.role-name { display: block; font-weight: 700; font-size: 1.1rem; color: var(--accent); }
+.role-desc { display: block; font-size: 14px; color: var(--muted); line-height: 1.6; margin-top: 4px; }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 16px;
+  text-align: center;
+  font-size: 14px;
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>スイッチャー | RTA EXPERIENCE スタッフマニュアル</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">RTA EXPERIENCE スタッフマニュアル</a>
+    <nav class="site-nav">
+      <a href="index.html">トップ</a>
+      <a href="setup.html">設営・撤収</a>
+      <a href="reception.html">受付</a>
+      <a href="streaming.html">配信PC</a>
+      <a href="mixer.html">ミキサー</a>
+      <a href="switcher.html" aria-current="page">スイッチャー</a>
+      <a href="moderator.html">チャットモデレーター</a>
+    </nav>
+  </header>
+  <main class="content">
+<h1>スイッチャーの操作</h1>
+<p>映像を合成・切り替えします。OBSのスタジオモードに近い操作感です。</p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/B1hFBCbrC.png" target="_blank" rel="noopener"><img alt="スイッチャー操作画面" src="https://hackmd.io/_uploads/B1hFBCbrC.png" loading="lazy"></a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ボタン</th>
+<th>役割</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Program（上段・赤）</td>
+<td>配信・9面モニターへ現在出力中の映像を表示。基本的に触りません。</td>
+</tr>
+<tr>
+<td>Preview（下段・緑）</td>
+<td>次に切り替える映像を選択。</td>
+</tr>
+</tbody>
+</table></div>
+<p>トランジションボタンを押すか、レバーを倒すと、Previewで選んだ映像がProgramに切り替わります。</p>
+<h2>入力ソース一覧</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>映像</th>
+<th>サムネイル</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>天井カメラ</td>
+<td><a class="img-link" href="https://hackmd.io/_uploads/r111w2CrC.png" target="_blank" rel="noopener"><img alt="天井カメラ" src="https://hackmd.io/_uploads/r111w2CrC.png" loading="lazy"></a></td>
+<td>会場に常設。セットアップ中に表示。</td>
+</tr>
+<tr>
+<td>走者カメラ</td>
+<td><a class="img-link" href="https://hackmd.io/_uploads/HynuP20SA.png" target="_blank" rel="noopener"><img alt="走者カメラ" src="https://hackmd.io/_uploads/HynuP20SA.png" loading="lazy"></a></td>
+<td>走者を映す。プレイ中はSSRCで右下に表示。挨拶時は直接表示。</td>
+</tr>
+<tr>
+<td>インタビューカメラ</td>
+<td><a class="img-link" href="https://hackmd.io/_uploads/BJwdg33peg.png" target="_blank" rel="noopener"><img alt="インタビューカメラ" src="https://hackmd.io/_uploads/BJwdg33peg.png" loading="lazy"></a></td>
+<td>ストリーミングラウンジ（会場右奥の小部屋）からの映像。転換中のインタビュー時に使用。</td>
+</tr>
+<tr>
+<td>マトリクスからの映像（HDMI3）</td>
+<td><a class="img-link" href="https://hackmd.io/_uploads/HyfrO2ArC.png" target="_blank" rel="noopener"><img alt="マトリクスからの映像" src="https://hackmd.io/_uploads/HyfrO2ArC.png" loading="lazy"></a></td>
+<td>持ち込みノートPCからのゲーム画面＋配信レイアウト。終わりの挨拶時はスライド映像が送られてくる。</td>
+</tr>
+</tbody>
+</table></div>
+<h2>マトリクススイッチャーとは</h2>
+<p>複数の入力映像をそれぞれ別々の場所へ振り分けられる機器です（セレクター＋分配器のようなもの）。</p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/HkbRvetIbx.png" target="_blank" rel="noopener"><img alt="マトリクススイッチャー" src="https://hackmd.io/_uploads/HkbRvetIbx.png" loading="lazy"></a></p>
+<h2>シーン別の操作</h2>
+<p><a class="img-link" href="https://hackmd.io/_uploads/rkIZSlFL-g.png" target="_blank" rel="noopener"><img alt="操作フロー図" src="https://hackmd.io/_uploads/rkIZSlFL-g.png" loading="lazy"></a></p>
+<h3>最初の挨拶</h3>
+<p>天井カメラ → 走者カメラ → 天井カメラ の順に切り替えます。</p>
+<h3>イベント開始後（プレイ中）</h3>
+<p>天井カメラ → SuperSource（SSRC） → 天井カメラ の順に切り替えます。</p>
+<h3>記念撮影</h3>
+<ol>
+<li>マトリクスのボタンを「HDMI <strong>3</strong>」（上）→「9面 Multi」（下）の順に押し、9面モニターにゲーム画面を表示します。</li>
+<li>赤猫さんが写真を撮影します。</li>
+<li>マトリクスのボタンを「PC2」（上）→「9面 Multi」（下）の順に押し、9面モニターを配信と同じ映像に戻します。</li>
+</ol>
+<h3>インタビュー</h3>
+<ol>
+<li>ATEMスイッチャーでインタビューカメラに切り替えます。</li>
+<li>ワイヤレスマイクで話してもらいます（音量はアナログミキサーで操作）。</li>
+<li>インタビュー終了後、ATEMスイッチャーで天井カメラに切り替えます。</li>
+</ol>
+<h3>最後の挨拶</h3>
+<ol>
+<li>走者カメラに切り替えます。</li>
+<li>HiSTの合図でスライド画面に切り替えます。</li>
+<li>再びHiSTの合図で走者カメラに戻します。</li>
+<li>終了後、天井カメラに切り替えます。</li>
+</ol>
+<details>
+<summary>インタビューの旧手順（参考）</summary>
+<p>インタビューカメラの映像を床のHDMI端子に差していた頃のやり方です。</p>
+<ol>
+<li>マトリクスのボタンを「HDMI <strong>5</strong>」（上）→「BMD」（下）の順に押し、スイッチャーにインタビューカメラ映像を入力します。</li>
+<li>スイッチャーを操作してインタビューカメラに切り替えます（ワイプが残らないよう注意）。</li>
+<li>話し終わったら、スイッチャーで天井カメラに切り替えます。</li>
+<li>マトリクスのボタンを「HDMI <strong>3</strong>」（上）→「BMD」（下）の順に押し、スイッチャーにゲーム画面映像を入力します。</li>
+</ol>
+</details>
+  </main>
+  <footer class="site-footer">
+    <a href="index.html">← スタッフマニュアル トップへ</a>
+  </footer>
+  <script>
+    // スマホで開いたとき、ナビの現在ページが見える位置までスクロールする
+    var cur = document.querySelector('.site-nav [aria-current="page"]');
+    if (cur) cur.scrollIntoView({ inline: "center", block: "nearest" });
+  </script>
+</body>
+</html>

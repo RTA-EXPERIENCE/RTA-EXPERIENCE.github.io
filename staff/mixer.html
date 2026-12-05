@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ミキサー | RTA EXPERIENCE スタッフマニュアル</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">RTA EXPERIENCE スタッフマニュアル</a>
+    <nav class="site-nav">
+      <a href="index.html">トップ</a>
+      <a href="setup.html">設営・撤収</a>
+      <a href="reception.html">受付</a>
+      <a href="streaming.html">配信PC</a>
+      <a href="mixer.html" aria-current="page">ミキサー</a>
+      <a href="switcher.html">スイッチャー</a>
+      <a href="moderator.html">チャットモデレーター</a>
+    </nav>
+  </header>
+  <main class="content">
+<h1>ミキサーの操作</h1>
+<h2>機材構成</h2>
+<pre><code>X32（主な操作対象）→ マイクコンセント → MGP32X → 会場・配信
+</code></pre>
+<p>ミキサーは、1つのフェーダー・端子につき1つの音声（モノラル）です。ゲーム音などステレオで入出力したい場合は、フェーダーや端子を2つ使います。</p>
+<h2>デジタルミキサー（X32 COMPACT）</h2>
+<p>使用機材：<a href="https://www.electori-br.jp/products/654.html" target="_blank" rel="noopener">X32 COMPACT</a></p>
+<p>おおまかな操作については、<a href="https://docs.google.com/document/d/1yETiSQc2sGKSbNbuAcNVM8sE1oO0vTLDCxJrWnnU-jI/edit#heading=h.1my5jzls54b" target="_blank" rel="noopener">RTA in Japanのマニュアル</a>も参考にしてください。</p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/r1eE2CleA.png" target="_blank" rel="noopener"><img alt="X32 COMPACT 上面図" src="https://hackmd.io/_uploads/r1eE2CleA.png" loading="lazy"></a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>エリア</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左上</td>
+<td>細かい調整ツマミ。GAINだけ使えれば当面OK</td>
+</tr>
+<tr>
+<td>右上</td>
+<td>メーター・波形・各種設定</td>
+</tr>
+<tr>
+<td>左下</td>
+<td>インプット側フェーダー（入力音量の調整）</td>
+</tr>
+<tr>
+<td>右下</td>
+<td>アウトプット側フェーダー（出力音量の調整）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>ポイント</strong>：フェーダーの基本位置は <strong>0dB</strong> です（一番下に下げることとは異なります）。</p>
+</blockquote>
+<p>モニター用の白いヘッドホンがあります。[SOLO]を押すと、選んだフェーダーの音だけを確認できます。[MUTE]はなるべく使わないでください。</p>
+<p>MUTE GROUPSの「1」を押すと、マイク2本のミュートをまとめてON/OFFできます。</p>
+<h2>メインアウト（配信・会場に流れる音）の調整</h2>
+<p>X32のメインアウト音声は、裏のMGP32Xの「マイクコンセント MIC1」に入力され、会場・配信へ流れます。一番右のフェーダーがメインアウトです。</p>
+<h3>マイク音の調整</h3>
+<p>マイクはch1とch2に入力されています。</p>
+<ol>
+<li>調整したいマイクの[SELECT]を押します。</li>
+<li>左上のGAINを調整します。</li>
+<li>喋ったとき、右のメーターが <strong>-18dB</strong>（オレンジ色になる手前）を目安に調整します。</li>
+</ol>
+<blockquote>
+<p>⚠️ <strong>調整後はGAINを触らず、フェーダーで音量を調整してください。</strong>大きな声で0dBを超えたり、声が割れたと感じたらGAINを下げます。</p>
+</blockquote>
+<h3>ゲーム音の調整</h3>
+<p>ゲームごとに大きく変わることは少ないため、基本的にフェーダーの調整だけでOKです。極端に大きい・小さい場合はGAINを調整します。</p>
+<blockquote>
+<p>⚠️ <strong>ゲーム音はステレオのため、2つのチャンネルを使用します。片方のフェーダーを動かすともう片方も連動します。操作する際は必ず片方だけ触るようにしてください（両方同時に動かすと破損の原因になります）。</strong></p>
+</blockquote>
+<p>調整の基準として、BGMのみ流れているときにメーターが <strong>-30dB</strong> になる程度を目安にしてください（あくまで目安です）。走者・解説の声が聞き取りにくくならない程度に上げると、会場の音響でBGMを楽しめます。</p>
+<h2>走者・解説のヘッドホンから出る音の調整</h2>
+<p><strong>SENDS ON FADER</strong> 機能を使い、出力端子ごとに音量を調整します。</p>
+<blockquote>
+<p>💡 SENDS ON FADERが点灯中は、SELECTで選んだバス（Bus）へ出力する音量を調整する状態です。</p>
+</blockquote>
+<p><strong>おおよその目安となるフェーダー値</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>音源</th>
+<th>フェーダー値</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本人の声</td>
+<td>-25dB</td>
+</tr>
+<tr>
+<td>相方の声</td>
+<td>0dB</td>
+</tr>
+<tr>
+<td>ゲーム音</td>
+<td>-20dB前後</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>手順</strong></p>
+<ol>
+<li>
+<p>中央の[SENDS ON FADER]を押し、設定したいアウトプットの[SELECT]を押します。</p>
+<ul>
+<li>基本的に走者はBus1、解説はBus2です。</li>
+</ul>
+<p><a class="img-link" href="https://hackmd.io/_uploads/BkN5leZeR.jpg" target="_blank" rel="noopener"><img alt="SENDS ON FADER操作" src="https://hackmd.io/_uploads/BkN5leZeR.jpg" loading="lazy"></a></p>
+</li>
+<li>
+<p>インプット側のフェーダーを調整します。この状態でフェーダーを操作すると、選択したアウトプットの音量だけが変わります。</p>
+</li>
+<li>
+<p>走者と会話しながらちょうどいい音量に調整します。</p>
+<ul>
+<li>ミキサー左上の <strong>TALKBACKボタン</strong> を押しながらマイクに向かって話すと、走者・解説に声が届きます（Aは押している間のみ、BはON/OFFの切り替え）。</li>
+</ul>
+</li>
+<li>
+<p>全員分の調整が終わったら[SENDS ON FADER]を再度押して、メインアウト操作に戻します。</p>
+</li>
+</ol>
+<details>
+<summary>HiST流 超簡易ミキサーセットアップ</summary>
+<p><strong>1. 下準備</strong></p>
+<p>SENDS ON FADERを押し、各ヘッドセットのフェーダーをあらかじめ以下の値に設定しておきます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>音源</th>
+<th>値</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本人の声</td>
+<td>-25dB</td>
+</tr>
+<tr>
+<td>相方の声</td>
+<td>0dB</td>
+</tr>
+<tr>
+<td>ゲーム音</td>
+<td>-20dB</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>2. 走者・解説のマイク音声GAINを調整する</strong></p>
+<p>2人いる場合は「会話できますか？」などと声をかけると、返答をもらいながらGAINの調整ができます。</p>
+<p><strong>3. ヘッドホンのゲーム音を調整する</strong></p>
+<p>「ゲーム音はいかがですか？」と聞き、必要であれば5dBずつ調整して「これでいかがですか？」を繰り返します。終盤は微調整。</p>
+<p>全員の調整が終わったら「聞こえ方で気になることはありますか？」と確認し、要望に応じて調整します（例：「自分の声が欲しい」「相方の声を大きくして」など）。</p>
+<hr />
+<p><strong>補足</strong></p>
+<p>慣れてくると、手順2と3を同時進行できるようになります。調整が終わらないときは追加で話してもらいましょう。</p>
+<p>MAIN OUTに対するフェーダーは、マイクを0dB、ゲーム音は好みの値に設定します。</p>
+<p>画面切り替え直後の発話は声が大きくなりやすいため、フェーダーに手をかけておき、すぐ調整できる状態にしておきましょう。</p>
+</details>
+<h2>アナログミキサー（YAMAHA MGP32X）</h2>
+<p>使用機材：<a href="https://www.soundhouse.co.jp/products/detail/item/184047/" target="_blank" rel="noopener">YAMAHA MGP32X</a></p>
+<p>会場と配信に流す音を調整します。HiSTが「はーはー、へーへー」と歩いているときは会場音量を調整中のサインです。</p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/rkBihjhTgl.png" target="_blank" rel="noopener"><img alt="MGP32X 全体図" src="https://hackmd.io/_uploads/rkBihjhTgl.png" loading="lazy"></a></p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/Bkpu2P6Lp.jpg" target="_blank" rel="noopener"><img alt="出力先" src="https://hackmd.io/_uploads/Bkpu2P6Lp.jpg" loading="lazy"></a></p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/rJQAiDp8p.jpg" target="_blank" rel="noopener"><img alt="アウトプット側" src="https://hackmd.io/_uploads/rJQAiDp8p.jpg" loading="lazy"></a></p>
+<p><strong>アウトプット側フェーダー</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>出力</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GROUP 1,2</td>
+<td>会場のサブウーファーへ出力</td>
+</tr>
+<tr>
+<td>GROUP 3,4</td>
+<td>OBS（スイッチャー）へ出力</td>
+</tr>
+<tr>
+<td>STEREO</td>
+<td>会場のメインスピーカーへ出力</td>
+</tr>
+</tbody>
+</table></div>
+<p>全体の音量を一括で変更します。ハウリングが起きない程度に大きく設定してください。マイクとゲーム音のバランスを細かく調整したい場合は、インプット側のフェーダーを使います。</p>
+<p><strong>各インプットチャンネルのツマミ</strong></p>
+<ul>
+<li><strong>サブSP（スピーカー）</strong>：観客席上のスピーカーに出力する音量。ハウリングが起きない程度に大きく（GROUP 1,2より少し小さめが目安）。</li>
+<li><strong>STREAMING LOUNGE / FREE LAYOUT AREA</strong>：天井埋め込みスピーカーに出力。かなり大きくてOKです。</li>
+</ul>
+<p>AFLボタンを押すと、Phone端子からプレビュー音声を確認できます。右端の「MONITOR」ツマミで9面モニター下のスピーカーからプレビュー音を出すこともできますが、基本的には使いません。</p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/ry99oD6La.jpg" target="_blank" rel="noopener"><img alt="インプット側" src="https://hackmd.io/_uploads/ry99oD6La.jpg" loading="lazy"></a></p>
+<p>各チャンネル右側のボタンで出力先を選べます。</p>
+<ul>
+<li><strong>1-2</strong> → GROUP 1,2へ出力</li>
+<li><strong>3-4</strong> → GROUP 3,4へ出力</li>
+<li><strong>ST</strong> → STEREOへ出力</li>
+</ul>
+<p>「会場には流したいけど配信には載せたくない」といった音の振り分けもここで行います。</p>
+<blockquote>
+<p>⚠️ インプット・アウトプット共通で、上部の <strong>ONボタンが点灯していないと音が出ません</strong>。</p>
+</blockquote>
+<h2>参考リンク</h2>
+<ul>
+<li><a href="https://jp.yamaha.com/files/download/other_assets/0/329510/mgp32x_ja_om_e0.pdf" target="_blank" rel="noopener">ミキサーマニュアル（MGP32X）</a></li>
+</ul>
+  </main>
+  <footer class="site-footer">
+    <a href="index.html">← スタッフマニュアル トップへ</a>
+  </footer>
+  <script>
+    // スマホで開いたとき、ナビの現在ページが見える位置までスクロールする
+    var cur = document.querySelector('.site-nav [aria-current="page"]');
+    if (cur) cur.scrollIntoView({ inline: "center", block: "nearest" });
+  </script>
+</body>
+</html>

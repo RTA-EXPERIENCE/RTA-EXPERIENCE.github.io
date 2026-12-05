@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>配信PC | RTA EXPERIENCE スタッフマニュアル</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">RTA EXPERIENCE スタッフマニュアル</a>
+    <nav class="site-nav">
+      <a href="index.html">トップ</a>
+      <a href="setup.html">設営・撤収</a>
+      <a href="reception.html">受付</a>
+      <a href="streaming.html" aria-current="page">配信PC</a>
+      <a href="mixer.html">ミキサー</a>
+      <a href="switcher.html">スイッチャー</a>
+      <a href="moderator.html">チャットモデレーター</a>
+    </nav>
+  </header>
+  <main class="content">
+<h1>配信PC操作</h1>
+<p>OBS・NodeCGの操作と、Twitterへの投稿を担当します。</p>
+<h2>NodeCG</h2>
+<p>RTA in Japanで使われているシステムを流用しています。</p>
+<p>操作パネルの見た目は以下のとおりです（右側のTwitterは使いません）。</p>
+<p><a class="img-link" href="https://hackmd.io/_uploads/r1rvdEpV2.png" target="_blank" rel="noopener"><img alt="NodeCG操作パネル" src="https://hackmd.io/_uploads/r1rvdEpV2.png" loading="lazy"></a></p>
+<h2>準備</h2>
+<p>左下のチェックリストをもとに準備を進めます。</p>
+<p><strong>ゲーム情報の切り替え</strong><br />
+中央の「次 →」ボタンをクリックすると情報が切り替わります。押しすぎた場合は「← 前」をクリックしてください。明らかに誤りがある場合は「編集: 現在のゲーム」から直接編集してください。</p>
+<p><strong>Twitchの配信情報を確認</strong><br />
+配信タイトル、カテゴリは自動で切り替わります。<br />
+同名タイトルが複数ある場合など、正しいものが入っているかどうかを確認してください。<br />
+分からなかったら、明らかに間違っている場合に直すくらいで大丈夫です。</p>
+<p><strong>走者の準備確認</strong><br />
+ゲームのセッティングや走者の準備が整うまで待ちます。</p>
+<p><strong>ゲーム画面のクロップ</strong><br />
+OBSのゲーム画面にある不要な部分（主に4:3ゲームの黒枠）をクロップします。<br />
+ソースを右クリック → フィルタ → クロップ/パッド から数値を調整し、1〜2ドット余分にカットするくらいの気持ちで行います。</p>
+<p><strong>トランジション</strong><br />
+スイッチャーが画面を切り替えるのを待ちます。</p>
+<h2>出走</h2>
+<p>チェックリストがすべて埋まると、タイマー開始ボタンが使えるようになります。「開始」ボタンを押してタイマーをスタートさせます。</p>
+<h2>完走</h2>
+<p>名前の横にある「完走」ボタンを押してタイマーを止めます。</p>
+<p>誤って「完走」を押してしまった場合は、焦らず「再開」（同じボタン）を押してください。内部ではタイマーが動いているため、正しいタイムで再開されます。</p>
+<ul>
+<li><strong>「停止」</strong>：走者にトラブルが発生したときに使います。</li>
+<li><strong>「リセット」</strong>：走り直しや、次のゲームのセットアップ中に使います。</li>
+</ul>
+<h2>ツイート</h2>
+<p>NodeCG内の <code>STAFF.html</code> にツイートのテンプレートがあります。テキストをコピーして、Twitterの投稿フォームに貼り付けてください。</p>
+<p>Discordの <code>#現地写真</code> に赤猫さんが写真を投稿してくれるので、その画像をコピーしてTwitterに貼り付けてください。</p>
+<ul>
+<li>出走・完走のツイートは必須です。</li>
+<li>途中経過のツイートは、余裕があれば30分に1回程度お願いします。</li>
+<li>さらに余裕があれば、一言感想やクリップを添付してツイートしてください。</li>
+</ul>
+<h2>切り替え後</h2>
+<p>走者からNGが出なければ、記念撮影とインタビューを行います。NodeCGは記念撮影が終わるまで触らないでください。</p>
+  </main>
+  <footer class="site-footer">
+    <a href="index.html">← スタッフマニュアル トップへ</a>
+  </footer>
+  <script>
+    // スマホで開いたとき、ナビの現在ページが見える位置までスクロールする
+    var cur = document.querySelector('.site-nav [aria-current="page"]');
+    if (cur) cur.scrollIntoView({ inline: "center", block: "nearest" });
+  </script>
+</body>
+</html>
